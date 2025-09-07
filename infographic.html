@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluation Criteria for Diverse Literature</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#FFFFEA]">
+    
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <header class="text-center my-8 md:my-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#00537E]">Evaluation Criteria for Diverse Literature</h1>
+            <p class="text-lg md:text-xl text-[#00537E] mt-2">A Framework by Tschida, Ryan & Ticknor</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="md:col-span-2 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-3xl font-bold text-[#00537E] mb-4 text-center">Why Thoughtful Selection Matters</h2>
+                <p class="text-gray-700 text-center mb-6">High-quality diverse literature offers readers more than just a new story. According to Rudine Sims Bishop's foundational theory, books can act as "Windows, Mirrors, and Sliding Glass Doors." This framework helps us understand the profound impact of representation in literature. Choosing books carefully ensures these experiences are authentic and enriching.</p>
+                <div class="flex flex-col md:flex-row justify-around text-center gap-6">
+                    <div class="flex-1 p-4 rounded-lg bg-[#FFFFEA]">
+                        <span class="text-5xl">🪟</span>
+                        <h3 class="text-2xl font-bold text-[#00537E] mt-2">Windows</h3>
+                        <p class="text-gray-600 mt-1">Provide a view into the experiences and lives of others, building empathy and understanding of different cultures and perspectives.</p>
+                    </div>
+                    <div class="flex-1 p-4 rounded-lg bg-[#FFFFEA]">
+                        <span class="text-5xl">🪞</span>
+                        <h3 class="text-2xl font-bold text-[#00537E] mt-2">Mirrors</h3>
+                        <p class="text-gray-600 mt-1">Reflect a reader's own identity and experiences, validating their existence and affirming their place in the world.</p>
+                    </div>
+                    <div class="flex-1 p-4 rounded-lg bg-[#FFED66]">
+                        <span class="text-5xl">⚠️</span>
+                        <h3 class="text-2xl font-bold text-[#00537E] mt-2">The Danger of Single Stories</h3>
+                        <p class="text-gray-600 mt-1">Relying on one limited perspective can create and reinforce harmful stereotypes, flattening the complexity of a culture or group.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-3xl font-bold text-[#00537E] mb-2 text-center">Core Selection Criteria</h2>
+                <p class="text-gray-700 text-center mb-4">A truly inclusive book excels across multiple, interconnected criteria. This radar chart illustrates the key areas to evaluate. An ideal text should show strength in all dimensions, creating a balanced and authentic representation rather than excelling in one area at the expense of others.</p>
+                <div class="chart-container">
+                    <canvas id="selectionCriteriaChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-3xl font-bold text-[#00537E] mb-2 text-center">Literary & Artistic Quality</h2>
+                 <p class="text-gray-700 text-center mb-4">Powerful diverse literature is more than just a culturally relevant topic; it must also be a well-crafted piece of art. Content and craft are equally important. A compelling narrative, rich language, and high-quality illustrations are essential for a book to truly resonate with and engage readers.</p>
+                <div class="chart-container">
+                    <canvas id="qualityChart"></canvas>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-3xl font-bold text-[#00537E] mb-4 text-center">A Practical Evaluation Process</h2>
+                <p class="text-gray-700 text-center mb-8">Using a structured approach helps ensure a thorough and consistent evaluation. A checklist or rubric can guide this process, moving from a surface-level check to a deep analysis of both content and quality. This flowchart outlines a reliable method for reviewing potential texts.</p>
+                <div class="w-full">
+                    <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                        <div class="text-center p-4 bg-[#FFFFEA] rounded-lg shadow-md w-full md:w-1/4">
+                            <h3 class="font-bold text-[#00537E] text-lg">Step 1: Initial Review</h3>
+                            <p class="text-sm text-gray-600">Scan for stereotypes, biases, or tokenism. Is the representation respectful?</p>
+                        </div>
+                        <div class="text-[#00537E] text-2xl font-bold transform rotate-90 md:rotate-0">→</div>
+                        <div class="text-center p-4 bg-[#FFED66] rounded-lg shadow-md w-full md:w-1/4">
+                            <h3 class="font-bold text-[#00537E] text-lg">Step 2: Deep Analysis</h3>
+                             <p class="text-sm text-gray-600">Assess authenticity and for multiple perspectives. Does it avoid a "single story"?</p>
+                        </div>
+                        <div class="text-[#00537E] text-2xl font-bold transform rotate-90 md:rotate-0">→</div>
+                        <div class="text-center p-4 bg-[#00CECB] text-white rounded-lg shadow-md w-full md:w-1/4">
+                            <h3 class="font-bold text-lg">Step 3: Quality Check</h3>
+                             <p class="text-sm">Evaluate story elements, writing style, and artistic merit of illustrations.</p>
+                        </div>
+                         <div class="text-[#00537E] text-2xl font-bold transform rotate-90 md:rotate-0">→</div>
+                         <div class="text-center p-4 bg-[#FF5E5B] text-white rounded-lg shadow-md w-full md:w-1/4">
+                            <h3 class="font-bold text-lg">Step 4: Final Decision</h3>
+                             <p class="text-sm">Does the text provide an authentic, inclusive, and high-quality experience?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <footer class="text-center my-8 md:my-12">
+             <div class="bg-[#00537E] rounded-lg shadow-lg p-6 text-white">
+                <h2 class="text-3xl font-bold mb-2">The Goal: Authentic & Inclusive Collections</h2>
+                <p class="text-lg">By moving beyond surface-level diversity, we can build library and classroom collections that are not only representative but are also deeply authentic, inclusive, and of the highest literary quality for all readers.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const colorPalette = {
+            primary: '#00537E',
+            secondary: '#FF5E5B',
+            accent1: '#00CECB',
+            accent2: '#FFED66',
+            background: '#FFFFEA'
+        };
+
+        function wrapLabels(label) {
+            const maxLen = 16;
+            if (typeof label !== 'string' || label.length <= maxLen) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).length > maxLen && currentLine.length > 0) {
+                    lines.push(currentLine);
+                    currentLine = word;
+                } else {
+                    currentLine = currentLine ? currentLine + ' ' + word : word;
+                }
+            }
+            if (currentLine) {
+                lines.push(currentLine);
+            }
+            return lines;
+        }
+
+        const tooltipTitleCallback = function(tooltipItems) {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+
+        const selectionCtx = document.getElementById('selectionCriteriaChart').getContext('2d');
+        new Chart(selectionCtx, {
+            type: 'radar',
+            data: {
+                labels: ['Authenticity', 'Multiple Perspectives', 'Absence of Bias'],
+                datasets: [{
+                    label: 'Ideal Score',
+                    data: [10, 10, 10],
+                    backgroundColor: 'rgba(255, 94, 91, 0.2)',
+                    borderColor: colorPalette.secondary,
+                    borderWidth: 2,
+                    pointBackgroundColor: colorPalette.secondary
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { color: 'rgba(0, 83, 126, 0.2)' },
+                        grid: { color: 'rgba(0, 83, 126, 0.2)' },
+                        pointLabels: { font: { size: 14 }, color: colorPalette.primary },
+                        ticks: { display: false, beginAtZero: true, max: 10 }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                           title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const qualityCtx = document.getElementById('qualityChart').getContext('2d');
+        new Chart(qualityCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Authentic Content', 'High-Quality Craft'],
+                datasets: [{
+                    data: [50, 50],
+                    backgroundColor: [colorPalette.accent1, colorPalette.primary],
+                    borderColor: colorPalette.background,
+                    borderWidth: 4
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: colorPalette.primary,
+                            font: {
+                                size: 14
+                            }
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
